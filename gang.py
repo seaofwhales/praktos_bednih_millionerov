@@ -29,3 +29,4 @@ class Dog(Animal):
 
     def __del__(self):
         print(f"Объект {self.name} удален")
+        """end"""

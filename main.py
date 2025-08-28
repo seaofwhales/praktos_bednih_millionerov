@@ -1,18 +1,8 @@
 # main.py
-import gang as animal_module
+import polymorf as data_module
 
 def main():
-    # Создание и демонстрация объекта Animal
-    animal = animal_module.Animal("Барсик", 3, "Кошка")
-    animal.make_sound()
-    animal.info()
-    print()
-
-    # Создание и демонстрация объекта Dog
-    dog = animal_module.Dog("Рекс", 5, "Собака", "Овчарка")
-    dog.make_sound()
-    dog.info()
-    print()
+    data_module.main()
 
 if __name__ == "__main__":
     main()
